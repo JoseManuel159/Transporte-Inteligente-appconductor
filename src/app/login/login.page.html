@@ -1,0 +1,30 @@
+<ion-content [fullscreen]="true" class="login-page">
+
+  <div class="center-wrapper">
+    <div class="login-box">
+      <!-- Título -->
+      <h1 class="login-title">Iniciar sesión del conductor</h1>
+
+      <!-- Icono grande -->
+      <ion-icon name="person-circle" class="user-icon"></ion-icon>
+
+      <!-- Formulario -->
+      <div class="login-form">
+        <ion-item class="input-item">
+          <ion-label position="floating" class="input-label">Correo o usuario</ion-label>
+          <ion-input [(ngModel)]="correo" type="email" class="input-field"></ion-input>
+        </ion-item>
+
+        <ion-item class="input-item">
+          <ion-label position="floating" class="input-label">Contraseña</ion-label>
+          <ion-input [(ngModel)]="contrasena" type="password" class="input-field"></ion-input>
+        </ion-item>
+
+        <ion-button expand="block" (click)="login()">Iniciar sesión</ion-button>
+
+        <p *ngIf="errorMessage" class="error-msg">{{ errorMessage }}</p>
+      </div>
+    </div>
+  </div>
+
+</ion-content>

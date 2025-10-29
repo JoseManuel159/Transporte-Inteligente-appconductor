@@ -1,0 +1,37 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-menu-button></ion-menu-button>
+    </ion-buttons>
+    <ion-title>Home</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="ion-padding">
+
+  <!-- Título de la ruta -->
+  <h2 class="home-title">
+    Ruta de la línea {{ linea || '...' }}
+  </h2>
+
+  <!-- Cuadro grande para la ruta -->
+  <div class="ruta-container">
+    <p class="ruta-placeholder">Mapa de la ruta aquí</p>
+  </div>
+
+  <!-- Título de puntos de control -->
+  <h3 class="control-title">Puntos de Control</h3>
+
+  <!-- Contenedor para el cuadro y el icono de alerta -->
+  <div class="control-wrapper">
+    <!-- Cuadro mediano para puntos de control -->
+    <div class="control-container">
+      <p class="control-placeholder">Información de los puntos de control</p>
+    </div>
+
+    <!-- Icono de alerta al costado derecho -->
+    <span class="alert-icon">⚠️</span>
+
+  </div>
+
+</ion-content>

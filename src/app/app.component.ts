@@ -3,9 +3,9 @@ import { IonApp, IonRouterOutlet } from '@ionic/angular/standalone';
 
 @Component({
   selector: 'app-root',
-  templateUrl: 'app.component.html',
-  imports: [IonApp, IonRouterOutlet],
+  templateUrl: './app.component.html',
+  styleUrls: ['./app.component.scss'],
+  standalone: true,
+  imports: [IonApp, IonRouterOutlet]  // ✅ Importamos los componentes de Ionic usados
 })
-export class AppComponent {
-  constructor() {}
-}
+export class AppComponent {}

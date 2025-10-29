@@ -1,0 +1,62 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-menu-button></ion-menu-button>
+    </ion-buttons>
+    <ion-title>Registros</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="registros-page">
+  <div class="page-container">
+    <!-- Título -->
+    <h2 class="section-title">Información de la Unidad</h2>
+
+    <div class="unit-info">
+      <!-- Imagen -->
+      <div class="unit-image">
+        <img src="assets/unidad-placeholder.jpeg" alt="Imagen de la unidad">
+      </div>
+
+      <!-- Primeros cuadros: placa y marca/modelo -->
+      <div class="unit-quick-info">
+        <div class="info-box">
+          <label>Numero de Placa</label>
+          <div class="info-value">{{ unidad?.placa || '---' }}</div>
+        </div>
+        <div class="info-box">
+          <label>Marca y Modelo</label>
+          <div class="info-value">{{ unidad?.marcaModelo || '---' }}</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Cuadros largos -->
+    <div class="unit-details">
+      <div class="info-box-full">
+        <label>Conductor</label>
+        <div class="info-value">{{ conductor?.nombresApellidos || '---' }}</div>
+      </div>
+      <div class="info-box-full">
+        <label>Numero de Licencia</label>
+        <div class="info-value">{{ conductor?.licencia || '---' }}</div>
+      </div>
+      <div class="info-box-full">
+        <label>Celular</label>
+        <div class="info-value">{{ conductor?.telefono || '---' }}</div>
+      </div>
+      <div class="info-box-full">
+        <label>Capacidad</label>
+        <div class="info-value">{{ unidad?.capacidad || '---' }}</div>
+      </div>
+      <div class="info-box-full">
+        <label>Categoria</label>
+        <div class="info-value">{{ unidad?.categoria || '---' }}</div>
+      </div>
+      <div class="info-box-full">
+        <label>Estado de la Unidad</label>
+        <div class="info-value">{{ unidad?.estadoLegal || '---' }}</div>
+      </div>
+    </div>
+  </div>
+</ion-content>

@@ -1,0 +1,74 @@
+<ion-app>
+
+  <!-- Menú lateral -->
+  <ion-menu side="start" menuId="main-menu" contentId="main-content">
+
+    <!-- Header del menú con usuario -->
+    <ion-header>
+      <ion-toolbar color="primary">
+        <ion-title class="menu-title">Menú</ion-title>
+      </ion-toolbar>
+    </ion-header>
+
+    <ion-content>
+      <!-- Sección usuario -->
+      <div class="menu-user">
+        <ion-icon name="person-circle" class="menu-user-icon"></ion-icon>
+        <div class="menu-user-name">{{ userName || 'Usuario' }}</div>
+      </div>
+
+      <ion-list>
+        <ion-item button (click)="navigate('/home')">
+          <ion-icon slot="start" name="home-outline"></ion-icon>
+          <span>Home</span>
+        </ion-item>
+
+        <ion-item button (click)="navigate('/configuracion')">
+          <ion-icon slot="start" name="settings-outline"></ion-icon>
+          <span>Configuración</span>
+        </ion-item>
+
+        <ion-item button (click)="navigate('/registros')">
+          <ion-icon slot="start" name="folder-outline"></ion-icon>
+          <span>Registros</span>
+        </ion-item>
+
+        <ion-item button (click)="logout()">
+          <ion-icon slot="start" name="log-out-outline"></ion-icon>
+          <span>Cerrar Sesión</span>
+        </ion-item>
+
+      </ion-list>
+
+
+
+    </ion-content>
+  </ion-menu>
+
+  <!-- Contenido principal -->
+  <div class="ion-page" id="main-content">
+
+    <!-- Barra superior -->
+    <ion-header>
+      <ion-toolbar color="primary">
+        <ion-buttons slot="start">
+          <ion-menu-button [autoHide]="false"></ion-menu-button>
+        </ion-buttons>
+
+        <ion-title>MovilAPP</ion-title>
+
+        <ion-buttons slot="end" class="user-info">
+          <ion-icon name="person-circle"></ion-icon>
+          <span>{{ userName || 'Usuario' }}</span>
+        </ion-buttons>
+      </ion-toolbar>
+    </ion-header>
+
+    <!-- Contenedor centrado para las páginas internas -->
+    <div class="page-wrapper">
+      <ion-router-outlet></ion-router-outlet>
+    </div>
+
+  </div>
+
+</ion-app>
